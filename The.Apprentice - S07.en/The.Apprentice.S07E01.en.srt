@@ -3321,7 +3321,7 @@ that's the way it works, sadly.
 
 729
 00:39:54,000 --> 00:39:57,410
-?We leave it in the boardroom.
+ We leave it in the boardroom.
 
 730
 00:39:57,445 --> 00:39:59,452
