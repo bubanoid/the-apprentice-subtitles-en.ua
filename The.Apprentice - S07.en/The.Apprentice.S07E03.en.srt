@@ -326,13 +326,11 @@ We can.
 
 75
 00:03:54,040 --> 00:04:02,130
-<font color="#ffff00">-=www.ydy.com/bbs=-
-proudly presents</font>
+<font color="#ffff00">-=www.ydy.com/bbs=-</font>
 
 76
 00:04:05,120 --> 00:04:13,210
-<font color="#ffff00">-=www.ydy.com/bbs=-
-sync:ﬂ«»‚»‚</font>
+<font color="#ffff00">-=www.ydy.com/bbs=-</font>
 
 77
 00:04:55,910 --> 00:04:57,900
@@ -3640,8 +3638,7 @@ proudly presents</font>
 
 799
 00:41:30,000 --> 00:41:34,640
-<font color="#ffff00">-=www.ydy.com/bbs=-
-sync:ﬂ«»‚»‚</font>
+<font color="#ffff00">-=www.ydy.com/bbs=-</font>
 
 800
 00:41:34,650 --> 00:41:35,490
